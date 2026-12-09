@@ -1,20 +1,20 @@
 {
-  "name": "diwcalcmc_pkg",
-  "package": "diwcalcmc_pkg",
-  "version": "1.0.0",
-  "title": "مكتبة diwcalcmc_pkg — مكتبة dIWCalcMC_pkg للغة APL للغة APL",
-  "description": "مكتبة dIWCalcMC_pkg للغة APL. كلمات عربية للغة APL تلف حزمة dIWCalcMC_pkg.",
-  "entry": "diwcalcmc_pkg_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "diwcalcmc_pkg"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "diwcalcmc_pkg"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-diwcalcmc_pkg"
+ "name": "diwcalcmc_pkg",
+ "package": "diwcalcmc_pkg",
+ "version": "1.0.0",
+ "title": "مكتبة diwcalcmc_pkg للغة APL",
+ "description": "مكتبة dIWCalcMC_pkg للغة APL. كلمات عربية للغة APL تلف حزمة dIWCalcMC_pkg.",
+ "entry": "diwcalcmc_pkg_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "diwcalcmc_pkg"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "diwcalcmc_pkg"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-diwcalcmc_pkg"
 }
