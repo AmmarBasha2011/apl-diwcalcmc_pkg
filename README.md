@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة diwcalcmc_pkg للغة APL
 
 مكتبة dIWCalcMC_pkg للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dIWCalcMC_pkg`.
